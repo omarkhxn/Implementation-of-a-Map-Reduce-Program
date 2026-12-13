@@ -1,5 +1,7 @@
 # Top 3 Cities by Average Credit Card Spend (Hadoop MapReduce)
 
+> **In plain words:** I wrote a program that works out the average card spend in each city, then picks the top 3 cities. It runs as two Hadoop MapReduce jobs.
+
 A two-stage Hadoop MapReduce program that analyses credit card transactions from India. It calculates the average amount spent in each city and finds the top 3 cities with the highest average spend.
 
 Built for a university module on High Performance Computational Infrastructure.
